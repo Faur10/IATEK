@@ -1,0 +1,9 @@
+{
+  "name": "iatek-ingenieria",
+  "version": "1.0.0",
+  "description": "Ejecución de órdenes de ingeniería IO-ING para IATEK ORCHESTRATOR: inventario de lo operativo vs. simulado, backend NestJS + Prisma + PostgreSQL local, motor de orquestación con transiciones validadas, aislamiento entre proyectos, pruebas de integración y entrega al Orquestador. Incluye guardas que bloquean cambios en proyectos protegidos, despliegues públicos y llamadas a APIs pagas.",
+  "author": {
+    "name": "IATEK"
+  },
+  "keywords": ["iatek", "orchestrator", "nestjs", "prisma", "postgresql", "integracion", "handoff"]
+}
