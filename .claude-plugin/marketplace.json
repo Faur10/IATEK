@@ -1,0 +1,19 @@
+{
+  "name": "iatek-ingenieria-marketplace",
+  "owner": {
+    "name": "IATEK"
+  },
+  "metadata": {
+    "description": "Plugins de ingeniería de IATEK para órdenes del Orquestador Central.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "iatek-ingenieria",
+      "source": "./plugins/iatek-ingenieria",
+      "description": "Ejecución de órdenes de ingeniería IO-ING (integración, fortalecimiento, persistencia, pruebas y entrega) con guardas sobre proyectos protegidos, APIs pagas y despliegues.",
+      "version": "1.0.0",
+      "category": "development"
+    }
+  ]
+}

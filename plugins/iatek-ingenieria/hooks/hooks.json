@@ -1,0 +1,17 @@
+{
+  "description": "Guardas de las órdenes IO-ING: proyectos protegidos, despliegues públicos y APIs pagas.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Write|Edit|MultiEdit|NotebookEdit|WebFetch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/guarda-io-ing.mjs\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
